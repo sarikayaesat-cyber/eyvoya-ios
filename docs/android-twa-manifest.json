@@ -1,0 +1,45 @@
+{
+  "packageId": "com.eyvoya.app",
+  "host": "eyvoya.com",
+  "name": "EYVOYA — Discover the World Through Sound",
+  "launcherName": "EYVOYA",
+  "display": "standalone",
+  "themeColor": "#1e3a5f",
+  "themeColorDark": "#1e3a5f",
+  "navigationColor": "#1e3a5f",
+  "navigationColorDark": "#1e3a5f",
+  "navigationDividerColor": "#1e3a5f",
+  "navigationDividerColorDark": "#1e3a5f",
+  "backgroundColor": "#ffffff",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://eyvoya.com/eyvoya-icon-512.png",
+  "maskableIconUrl": "https://eyvoya.com/eyvoya-icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./eyvoya-upload-key.keystore",
+    "alias": "eyvoya"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 2,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": {
+      "enabled": true
+    }
+  },
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://eyvoya.com/",
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": []
+}

@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "当您按下麦克风按钮时，EYVOYA 会聆听，以便您搜索、下达指令、口述评论或与助手对话。";
+NSSpeechRecognitionUsageDescription = "EYVOYA 将您说的话转换为文字，用于搜索餐厅、执行指令和撰写评论。Apple 可能会处理您的语音。";
+NSLocationWhenInUseUsageDescription = "EYVOYA 使用您的位置查找附近的餐厅、朗读距离并开始步行或驾车导航。";
+NSLocationAlwaysAndWhenInUseUsageDescription = "EYVOYA 使用您的位置查找附近的餐厅、朗读距离并开始步行或驾车导航。";

@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "EYVOYA, arama yapmanız, komut vermeniz, sesle yorum yazmanız veya asistanla konuşmanız için yalnızca mikrofon düğmesine bastığınızda dinler.";
+NSSpeechRecognitionUsageDescription = "EYVOYA, restoran aramak, komutları uygulamak ve yorum yazmak için söylediklerinizi metne çevirir. Konuşmanız Apple tarafından işlenebilir.";
+NSLocationWhenInUseUsageDescription = "EYVOYA, yakınınızdaki restoranları bulmak, mesafeleri okumak ve yürüyüş veya araç tarifini başlatmak için konumunuzu kullanır.";
+NSLocationAlwaysAndWhenInUseUsageDescription = "EYVOYA, yakınınızdaki restoranları bulmak, mesafeleri okumak ve yürüyüş veya araç tarifini başlatmak için konumunuzu kullanır.";

@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "EYVOYA escucha cuando pulsa un botón de micrófono, para buscar, dar órdenes, dictar una opinión o hablar con el asistente.";
+NSSpeechRecognitionUsageDescription = "EYVOYA convierte lo que dice en texto para buscar restaurantes, seguir órdenes y escribir opiniones. Apple puede procesar su voz.";
+NSLocationWhenInUseUsageDescription = "EYVOYA usa su ubicación para encontrar restaurantes cercanos, leer las distancias e iniciar indicaciones a pie o en coche.";
+NSLocationAlwaysAndWhenInUseUsageDescription = "EYVOYA usa su ubicación para encontrar restaurantes cercanos, leer las distancias e iniciar indicaciones a pie o en coche.";

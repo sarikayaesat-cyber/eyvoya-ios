@@ -1,0 +1,66 @@
+# Builds the iPhone and iPad app on an online Mac (codemagic.io). It never touches the website or the Android app.
+# Setup steps: docs/ios-setup.md
+definitions:
+  scripts:
+    - &install
+      name: Install tools and packages
+      script: |
+        npm install -g bun@1.4.5
+        bun install --frozen-lockfile
+    - &prepare
+      name: Build EYVOYA and copy it into the Apple project
+      script: |
+        bun run build:ios
+        bun run ios:sync
+
+workflows:
+  # Works without an Apple Developer membership: proves the Apple project compiles.
+  ios-check:
+    name: EYVOYA iPhone - compile check
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      node: 22
+      xcode: 26.6
+    scripts:
+      - *install
+      - *prepare
+      - name: Compile for the iPhone simulator
+        script: |
+          xcodebuild build -project ios/App/App.xcodeproj -scheme App -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/simulator CODE_SIGNING_ALLOWED=NO
+    artifacts:
+      - build/simulator/Build/Products/Debug-iphonesimulator/App.app
+
+  # Needs the Apple Developer membership, an App Store Connect API key named "EYVOYA" and signing files in Codemagic.
+  ios-testflight:
+    name: EYVOYA iPhone - send to TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: EYVOYA
+    environment:
+      node: 22
+      xcode: 26.6
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.eyvoya.app
+    scripts:
+      - *install
+      - *prepare
+      - name: Give this build its own number
+        script: sed -i '' "s/CURRENT_PROJECT_VERSION = .*;/CURRENT_PROJECT_VERSION = $((BUILD_NUMBER + 1));/" ios/App/App.xcodeproj/project.pbxproj
+      - name: Apply signing
+        script: xcode-project use-profiles --project ios/App/App.xcodeproj
+      - name: Build the signed app
+        script: xcode-project build-ipa --project ios/App/App.xcodeproj --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        # Internal testers get each build without an Apple review. Nothing is sent to the App Store itself.
+        submit_to_testflight: false
+        submit_to_app_store: false

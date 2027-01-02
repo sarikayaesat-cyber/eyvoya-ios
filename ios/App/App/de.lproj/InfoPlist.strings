@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "EYVOYA hört zu, wenn Sie eine Mikrofontaste drücken, damit Sie suchen, Befehle geben, Bewertungen diktieren oder mit dem Assistenten sprechen können.";
+NSSpeechRecognitionUsageDescription = "EYVOYA wandelt Gesprochenes in Text um, um Restaurants zu suchen, Befehle auszuführen und Bewertungen zu schreiben. Apple kann Ihre Sprache verarbeiten.";
+NSLocationWhenInUseUsageDescription = "EYVOYA verwendet Ihren Standort, um Restaurants in der Nähe zu finden, Entfernungen vorzulesen und Wegbeschreibungen zu starten.";
+NSLocationAlwaysAndWhenInUseUsageDescription = "EYVOYA verwendet Ihren Standort, um Restaurants in der Nähe zu finden, Entfernungen vorzulesen und Wegbeschreibungen zu starten.";

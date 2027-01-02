@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.eyvoya.app",
+      "sha256_cert_fingerprints": [
+        "06:D6:2F:A2:B6:A1:96:6E:6A:95:3D:F7:FE:2C:69:91:52:24:FA:AE:F0:42:7F:A4:0B:7E:40:FC:66:A7:8E:A9"
+      ]
+    }
+  }
+]

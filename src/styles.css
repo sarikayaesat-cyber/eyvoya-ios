@@ -1,0 +1,179 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-strong: color-mix(in oklab, var(--primary) 85%, var(--foreground));
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-star: var(--star);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-talk: var(--talk);
+  --color-talk-foreground: var(--talk-foreground);
+  --color-navbox: var(--navbox);
+  --color-navbox-foreground: var(--navbox-foreground);
+  --color-langred: var(--langred);
+  --color-freeblue: var(--freeblue);
+  --color-soundgold: var(--soundgold);
+  --color-addmint: var(--addmint);
+  --color-signcoral: var(--signcoral);
+  --color-sun: var(--soundgold);
+  --color-fav: var(--fav);
+  --color-fav-soft: var(--fav-soft);
+  --color-want: var(--want);
+  --color-want-soft: var(--want-soft);
+  --color-recent: var(--recent);
+  --color-recent-soft: var(--recent-soft);
+  --color-talk-soft: var(--talk-soft);
+  --color-loc: var(--loc);
+  --color-loc-soft: var(--loc-soft);
+  --color-welcome: var(--welcome);
+  --color-welcome-soft: var(--welcome-soft);
+  --color-convo: var(--convo);
+  --color-convo-soft: var(--convo-soft);
+  --color-try: var(--try);
+  --color-try-soft: var(--try-soft);
+  --color-eat: var(--eat);
+  --color-eat-soft: var(--eat-soft);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --shadow-voice: var(--shadow-voice-value);
+}
+
+:root {
+  --radius: 0.75rem;
+  /* Ocean Breeze, the owner's exact palette: teal #0097A7, turquoise #4DD0E1, navy #0B2D52, orange #FB8C00, light #E0F7FA. */
+  --background: #e0f7fa;
+  --foreground: #0b2d52;
+  --card: #ffffff;
+  --card-foreground: #0b2d52;
+  --popover: #ffffff;
+  --popover-foreground: #0b2d52;
+  --primary: #0097a7;
+  --primary-foreground: #ffffff;
+  --secondary: #4dd0e1;
+  --secondary-foreground: #0b2d52;
+  --muted: color-mix(in oklab, #4dd0e1 18%, #ffffff);
+  --muted-foreground: color-mix(in oklab, #0b2d52 82%, #ffffff);
+  --accent: color-mix(in oklab, #4dd0e1 38%, #ffffff);
+  --accent-foreground: #0b2d52;
+  --destructive: oklch(0.5 0.2 27);
+  --destructive-foreground: oklch(1 0 0);
+  --star: oklch(0.45 0.12 70);
+  --success: oklch(0.88 0.12 150);
+  --success-foreground: oklch(0.25 0.08 155);
+  --talk: oklch(0.44 0.12 150);
+  --talk-foreground: oklch(1 0 0);
+  /* Header: navy text on white, turquoise or orange keeps 4.5:1; white on teal is 3.5:1, so it is bold and large only. */
+  --navbox: color-mix(in oklab, #4dd0e1 38%, #ffffff);
+  --navbox-foreground: #0b2d52;
+  --langred: #0097a7;
+  --freeblue: #0b2d52;
+  --soundgold: #fb8c00;
+  --addmint: #fb8c00;
+  --signcoral: #4dd0e1;
+  /* Sections use deeper shades of the palette so white text keeps 4.5:1: navy, deep teal, navy-teal and a deep shade of the orange. Press to Speak stays green. */
+  --fav: oklch(0.53 0.15 50);
+  --fav-soft: color-mix(in oklab, #fb8c00 12%, #ffffff);
+  --want: #0b2d52;
+  --want-soft: color-mix(in oklab, #4dd0e1 16%, #ffffff);
+  --recent: color-mix(in oklab, #0097a7 62%, #0b2d52);
+  --recent-soft: #ffffff;
+  /* Home panels: each strong tone carries white text and reads on its own soft tint at 4.5:1 or better. */
+  --talk-soft: #ffffff;
+  --loc: color-mix(in oklab, #0097a7 35%, #0b2d52);
+  --loc-soft: #ffffff;
+  --welcome: oklch(0.53 0.15 50);
+  --welcome-soft: color-mix(in oklab, #fb8c00 12%, #ffffff);
+  --convo: #0b2d52;
+  --convo-soft: color-mix(in oklab, #4dd0e1 16%, #ffffff);
+  --try: color-mix(in oklab, #0097a7 62%, #0b2d52);
+  --try-soft: #ffffff;
+  --eat: oklch(0.53 0.15 50);
+  --eat-soft: color-mix(in oklab, #fb8c00 12%, #ffffff);
+  --border: color-mix(in oklab, #0097a7 45%, #ffffff);
+  --input: #0097a7;
+  --ring: #0b2d52;
+  --shadow-voice-value: 0 0 0 8px color-mix(in oklab, var(--primary) 15%, transparent);
+}
+
+/* iPhone edges (notch, home bar, landscape sides). These insets are 0 on the website and in the Android app. */
+@utility safe-screen {
+  padding: calc(1rem + env(safe-area-inset-top, 0px)) calc(1rem + env(safe-area-inset-right, 0px)) calc(1rem + env(safe-area-inset-bottom, 0px)) calc(1rem + env(safe-area-inset-left, 0px));
+}
+
+/* A full-width band inside the padded page, so it still reaches both edges of an iPhone held sideways. */
+@utility edge-to-edge {
+  margin-inline: calc(env(safe-area-inset-left, 0px) * -1);
+  padding-inline: env(safe-area-inset-left, 0px);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    font-size: 112.5%;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    /* A white strip keeps the clock and battery readable while the page scrolls under them. */
+    &::before {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 40;
+      height: env(safe-area-inset-top, 0px);
+      background-color: var(--color-card);
+    }
+  }
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 4px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@utility skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 50;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  &:focus {
+    top: 1rem;
+  }
+}

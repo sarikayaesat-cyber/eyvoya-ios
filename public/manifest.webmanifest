@@ -1,0 +1,31 @@
+{
+  "name": "EYVOYA — Discover the World Through Sound",
+  "short_name": "EYVOYA",
+  "description": "Accessible, voice-first restaurant discovery for blind and visually impaired people.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0097a7",
+  "icons": [
+    {
+      "src": "/eyvoya-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/eyvoya-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/eyvoya-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

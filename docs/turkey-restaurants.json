@@ -1,0 +1,7 @@
+[
+  { "name": "Çiya Sofrası", "city": "İstanbul", "district": "Kadıköy", "address": "Caferağa Mahallesi, Güneşlibahçe Sokak No:43, Kadıköy, İstanbul, Türkiye", "cuisine": "Türk mutfağı", "phone": "+902163303190", "source": "https://ciya.com.tr/?iletisim=" },
+  { "name": "Trilye Restoran", "city": "Ankara", "district": "Çankaya", "address": "Kazım Özalp Mahallesi, Kuleli Caddesi No:32, Gaziosmanpaşa, Çankaya, Ankara, Türkiye", "cuisine": "Deniz ürünleri", "phone": "+903124471200", "source": "https://trilye.com.tr/tr/iletisim/" },
+  { "name": "Deniz Restaurant", "city": "İzmir", "district": "Alsancak", "address": "Atatürk Caddesi No:188/B, Alsancak, İzmir, Türkiye", "cuisine": "Deniz ürünleri", "phone": "+902324644499", "source": "https://www.denizrestaurant.com.tr/" },
+  { "name": "7 Mehmet", "city": "Antalya", "district": "Muratpaşa", "address": "Meltem Mahallesi, Dumlupınar Bulvarı, Atatürk Kültür Parkı No:201, 07030 Muratpaşa, Antalya, Türkiye", "cuisine": "Türk ve Akdeniz mutfağı", "phone": "4440707", "source": "https://7mehmet.com/tr/iletisim" },
+  { "name": "Kebapçı İskender — İskender Efendi Konağı", "city": "Bursa", "district": "Osmangazi", "address": "Erdem Saker Botanik Parkı No:1, Osmangazi, Bursa, Türkiye", "cuisine": "İskender kebap", "phone": "+902242241867", "source": "https://iskender.com/dukkanlarimiz/" }
+]
